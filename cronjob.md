@@ -1,9 +1,8 @@
-   <link rel="stylesheet" href="./custom.css">
-   <style>
-     *{
-    direction:rtl;
-}
-   </style>
+   
+  <div align="center">
+    <img src="example.svg" width="400" height="400" alt="css-in-readme">
+    </div>
+
 
  # Task Scheduling 
    امکان اجرای روال ها و توابع را  به شکل های زیر فراهم می کند:
