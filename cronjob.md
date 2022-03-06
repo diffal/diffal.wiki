@@ -1,6 +1,6 @@
 
  # Task Scheduling 
- <div style="rtl">
+ <div dir="rtl" align="right">
    امکان اجرای روال ها و توابع را  به شکل های زیر فراهم می کند:
 </div>
 
