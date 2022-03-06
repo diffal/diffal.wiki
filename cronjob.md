@@ -1,4 +1,9 @@
    <link rel="stylesheet" href="./custom.css">
+   <style>
+     *{
+    direction:rtl;
+}
+   </style>
 
  # Task Scheduling 
    امکان اجرای روال ها و توابع را  به شکل های زیر فراهم می کند:
