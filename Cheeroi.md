@@ -10,28 +10,27 @@
 # html نحوه دریافت
 استفاده میکنیم `html` برای نمونه ما از یک کد
 
-<pre>
-`
+```
 <ul class="products">
   <li class="Cars"> pride </li>
   <li class="Real_Estate"> home </li>
 </ul>;
-`
-</pre>
+```
 
 ![the html query](https://user-images.githubusercontent.com/85103119/158368794-9f23e59e-8798-4d72-9c71-0624f42cea63.JPG)
 
  .متد را به عنوان آرگمان دریافت میکنیم `load`با استفاده از دستور
-<pre>
+```
+
 const product= cheerio.load(`<ul class="products">
   <li class="Cars"> pride </li>
   <li class="Real_Estate"> home </li>
 </ul>`)
 console.log(pretty(product.html()));  //for log html structure  // The pretty for show clean code
 
-</pre>
 
 
+```
 
 :است `html` نتیجه بدست آمده یک ساختار
 
